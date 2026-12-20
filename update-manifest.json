@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.2.6",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.6/DirectFlux-update.zip",
-      "size": 14079891,
-      "sha256": "3796d4649dad933a210f2e92d7d9902122866b538cfe39cd7be497f6b7621eb9",
+      "version": "0.2.7",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.7/DirectFlux-update.zip",
+      "size": 14079848,
+      "sha256": "6d8655222bc0a919e81b8137ff9f6497070fc63a9a1f88109ba7c47977ab0edb",
       "file": "DirectFlux.exe",
-      "notes": "Fluxer本体のpreload候補すべてへ組み込むようにしました。"
+      "notes": "組み込みコードをpreloadの先頭へ入れるようにしました。"
     }
   }
 }
