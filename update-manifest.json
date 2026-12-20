@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.2.2",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.2/DirectFlux-update.zip",
-      "size": 14071317,
-      "sha256": "b836a28f7f9f5f94b5a2a73465becb7e7a513a1ab383f24bd0f73b97cf9964b2",
+      "version": "0.2.3",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.3/DirectFlux-update.zip",
+      "size": 14073853,
+      "sha256": "3cea0275dfce37d84790e4d604959370abf5ed9c1227cc74366af3c6e18fcb1e",
       "file": "DirectFlux.exe",
-      "notes": "Fluxerの場所の検出を高速化し、app.asarの中のpreloadへ組み込めるようにしました。背景テーマCSSにテーマ見出しを付け、サイズを抑えました。"
+      "notes": "Fluxer画面のボタンが消えても付け直すようにし、診断にパネルからの連絡有無を表示します。app.asar組み立て直しの整合性チェック値も直しました。"
     }
   }
 }
