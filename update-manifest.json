@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.2.4",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.4/DirectFlux-update.zip",
-      "size": 14078447,
-      "sha256": "8791c458311a1bd1814df7de3e02f06cd17859b1840ebf8868f3a4dfc8ac4967",
+      "version": "0.2.5",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.5/DirectFlux-update.zip",
+      "size": 14079341,
+      "sha256": "ac1da66376de823d797c2794fc1bbd417c4373e8d08fefd5fceb8073cc22ae37",
       "file": "DirectFlux.exe",
-      "notes": "組み込み先のpreloadの選び方を直しました（ライブラリ側ではなくFluxer本体のpreloadへ入れます）。"
+      "notes": "preload候補の範囲を広げ、診断に候補一覧を出すようにしました。"
     }
   }
 }
