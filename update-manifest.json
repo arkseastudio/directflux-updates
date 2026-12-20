@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.2.0",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.0/DirectFlux-update.zip",
-      "size": 14027262,
-      "sha256": "d329b1663ad382bd61396f5f692cf264feee0fc7ccb9e7cf6d93384a3c736ff9",
+      "version": "0.2.1",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.1/DirectFlux-update.zip",
+      "size": 14038400,
+      "sha256": "4563f35323fea56bb5e50eb3385f88abf261bab7dab4560b39193eea3155b559",
       "file": "DirectFlux.exe",
-      "notes": "Fluxer画面の中にDirectFluxボタンを追加。ボタンからフレンド／サーバールーム通話と背景画像設定ができます。"
+      "notes": "Fluxerのインストール先検出を広げました（ショートカット・レジストリ・実行中プロセスから探します）。背景画像のテーマCSS書き出しとFluxer画面内の背景設定を、実機で表示できる方式に直しました。"
     }
   }
 }
