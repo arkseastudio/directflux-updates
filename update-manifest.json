@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.2.9",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.9/DirectFlux-update.zip",
-      "size": 14081220,
-      "sha256": "21a298a6ddc8ff4634f6166e64bfa9ff04e144c3f4b493a7c3873dbe2a410550",
+      "version": "0.3.0",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.0/DirectFlux-update.zip",
+      "size": 14084829,
+      "sha256": "0e4b34783f0ae642af60bd0e595637d612c7b4c5902054c329fafdba5b93c0b4",
       "file": "DirectFlux.exe",
-      "notes": "メイン側の読み込み方式の違いに対応しました。"
+      "notes": "Fluxerのメンバー一覧から通話できるようにし、自分のアイコンと名前をパネルに表示します。自分の声のプレビューと、背景画像の表示方式の変更も入っています。"
     }
   }
 }
