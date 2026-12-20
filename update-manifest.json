@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.2.8",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.8/DirectFlux-update.zip",
-      "size": 14081288,
-      "sha256": "5e8140af9718ab23d43bd3359ff0dac24beca4f4ef17f867c74205174d9df71d",
+      "version": "0.2.9",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.9/DirectFlux-update.zip",
+      "size": 14081220,
+      "sha256": "21a298a6ddc8ff4634f6166e64bfa9ff04e144c3f4b493a7c3873dbe2a410550",
       "file": "DirectFlux.exe",
-      "notes": "Fluxerのメイン側から画面へパネルを入れる方式を追加しました。"
+      "notes": "メイン側の読み込み方式の違いに対応しました。"
     }
   }
 }
