@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.2.1",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.1/DirectFlux-update.zip",
-      "size": 14038400,
-      "sha256": "4563f35323fea56bb5e50eb3385f88abf261bab7dab4560b39193eea3155b559",
+      "version": "0.2.2",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.2.2/DirectFlux-update.zip",
+      "size": 14071317,
+      "sha256": "b836a28f7f9f5f94b5a2a73465becb7e7a513a1ab383f24bd0f73b97cf9964b2",
       "file": "DirectFlux.exe",
-      "notes": "Fluxerのインストール先検出を広げました（ショートカット・レジストリ・実行中プロセスから探します）。背景画像のテーマCSS書き出しとFluxer画面内の背景設定を、実機で表示できる方式に直しました。"
+      "notes": "Fluxerの場所の検出を高速化し、app.asarの中のpreloadへ組み込めるようにしました。背景テーマCSSにテーマ見出しを付け、サイズを抑えました。"
     }
   }
 }
