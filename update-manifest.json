@@ -1,0 +1,14 @@
+{
+  "product": "DirectFlux",
+  "channel": "stable",
+  "releases": {
+    "app": {
+      "version": "0.1.0",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.1.0/DirectFlux-update.zip",
+      "size": 14001935,
+      "sha256": "e51ef437001a5219c582c361189fc4bbbfbf6e961f034e8790282ad18dc6e0c3",
+      "file": "DirectFlux.exe",
+      "notes": "初版。フレンド／サーバールームでコードなし通話、画面共有1080p60・1440p60、ノイズ抑制3種、背景画像。"
+    }
+  }
+}
