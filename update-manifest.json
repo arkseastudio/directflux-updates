@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.3.4",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.4/DirectFlux-update.zip",
-      "size": 14085468,
-      "sha256": "dbbb463f1baf025c4d2c5128ff492ffed749faff1c1618c61f2bd44b9b857ae4",
+      "version": "0.3.5",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.5/DirectFlux-update.zip",
+      "size": 14085312,
+      "sha256": "45a8ff38d6eeca6dbc8c0702419fde78f4c985b364dd7c22bd3d7e8dfc004e97",
       "file": "DirectFlux.exe",
-      "notes": "Fluxer画面のパネルと本体の通信方式を変え、ボタンやフレンド一覧が表示されるようにしました。"
+      "notes": "パネルと本体の中継が動いていなかった問題を直しました。"
     }
   }
 }
