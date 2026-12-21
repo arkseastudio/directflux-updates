@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.6.0",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.6.0/DirectFlux-update.zip",
-      "size": 14079249,
-      "sha256": "41ae7942e54cd659a7547f0b935bfc501042f5f38ccbe090d17d98ceb5e6206b",
+      "version": "0.6.1",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.6.1/DirectFlux-update.zip",
+      "size": 14080190,
+      "sha256": "6d5bb3c160a7b89c49b066f65b5f74f629098be2b2aa7005ebdc4216a3bcd407",
       "file": "DirectFlux.exe",
-      "notes": "DM機能を追加し、左側にフレンド一覧とボイスチャンネルを表示するようにしました。背景画像で文字の上に被るぼかしと面も取り除きました。"
+      "notes": "左端にダイレクトメッセージの吹き出しボタンを付け、押すと左側にフレンド一覧、中央にテキスト欄が出る形にしました。ボイスチャンネルでは参加者がチャンネル名の下にアイコンと名前で並びます。"
     }
   }
 }
