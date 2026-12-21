@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.5.7",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.7/DirectFlux-update.zip",
-      "size": 14078308,
-      "sha256": "795d7a107324a765518df626e1ec29bdf9a399a7d445ac8af616df721ae9e8fe",
+      "version": "0.6.0",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.6.0/DirectFlux-update.zip",
+      "size": 14079249,
+      "sha256": "41ae7942e54cd659a7547f0b935bfc501042f5f38ccbe090d17d98ceb5e6206b",
       "file": "DirectFlux.exe",
-      "notes": "DeepFilterNetの初期化と処理を専用Workerへ移し、通常版・ll版でノイズ抑制された声が返るよう直しました。プロフィールポップアップにも薄い背景を付けました。"
+      "notes": "DM機能を追加し、左側にフレンド一覧とボイスチャンネルを表示するようにしました。背景画像で文字の上に被るぼかしと面も取り除きました。"
     }
   }
 }
