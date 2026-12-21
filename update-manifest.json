@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.2",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.2/DirectFlux-update.zip",
-      "size": 14129909,
-      "sha256": "c0b7a173600d7006aaf05613946f32534b4ab0ec38d307c1cda9312525a82236",
+      "version": "0.8.3",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.3/DirectFlux-update.zip",
+      "size": 14129731,
+      "sha256": "62e14cec5437a3cd33d65b982e10a6244312da9edd5e4b6020d555f08bd7215c",
       "file": "DirectFlux.exe",
-      "notes": "アップデート確認ボタンを押したときの反応をはっきりさせました。確認中はボタン表示が変わり、結果も画面とお知らせで出ます。起動後にも一度だけ自動で確認します。初期化で問題が起きても、ボタン類が反応しなくならないようにしました。"
+      "notes": "フレンドがいる状態で起動すると設定画面へ行けなくなる問題を直しました。起動直後の初期化で止まっていたのが原因です。初期表示も設定画面にしました。アップデート確認ボタンの反応もはっきりさせ、起動後に自動で一度確認します。"
     }
   }
 }
