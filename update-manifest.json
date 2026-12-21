@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.5.3",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.3/DirectFlux-update.zip",
-      "size": 14079125,
-      "sha256": "2abc3a60f17d3e02b926340f3a2f421550eef6c4dbae88331ec6d2ba3df391fd",
+      "version": "0.5.4",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.4/DirectFlux-update.zip",
+      "size": 14079708,
+      "sha256": "5be57dbb3a36f5961f731f27191088a444ea44f84e81a6d084413da6874bb280",
       "file": "DirectFlux.exe",
-      "notes": "選択したマイクをそのまま使うよう入力デバイス設定を直し、設定と使用中のマイクが一致するか表示するようにしました。"
+      "notes": "背景画像の上でUIが読めるよう直し、マイクテストでノイズ抑制後の声が聞こえるようにしました。入力感度の設定も追加しました。"
     }
   }
 }
