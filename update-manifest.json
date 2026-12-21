@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.4.0",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.4.0/DirectFlux-update.zip",
-      "size": 14073011,
-      "sha256": "48d61599b8b520c7de1ef6713dd8b3d57d0ae1bfe0c8b118fa9fc57b0d342625",
+      "version": "0.5.0",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.0/DirectFlux-update.zip",
+      "size": 14075088,
+      "sha256": "93d68112695a35980a02c127f65f72e656c3f6db4df08ffd2567dcafac1b0be6",
       "file": "DirectFlux.exe",
-      "notes": "Fluxerの上に重なるボタンとパネルに作り替え、背景画像をテーマCSSで適用できるようにしました。初回だけ背景画面の案内に沿って設定してください"
+      "notes": "グループ通話を追加し、プロフィール設定と自分の声のプレビューを直しました。背景画像のCSS出力は本体の背景画面から行います。"
     }
   }
 }
