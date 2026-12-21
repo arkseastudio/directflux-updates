@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.6.1",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.6.1/DirectFlux-update.zip",
-      "size": 14080190,
-      "sha256": "6d5bb3c160a7b89c49b066f65b5f74f629098be2b2aa7005ebdc4216a3bcd407",
+      "version": "0.7.0",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.7.0/DirectFlux-update.zip",
+      "size": 14096661,
+      "sha256": "290f1bbc0c3025a11cc543ad0de262192d34be1a8846ddfbb95ce7d1fb42ee2b",
       "file": "DirectFlux.exe",
-      "notes": "左端にダイレクトメッセージの吹き出しボタンを付け、押すと左側にフレンド一覧、中央にテキスト欄が出る形にしました。ボイスチャンネルでは参加者がチャンネル名の下にアイコンと名前で並びます。"
+      "notes": "Fluxerアカウントでログインできるようにしました。ログインするとFluxerのフレンドがそのまま表示され、コード交換なしで通話やDMができます。背景画像のCSSも作り直しました。"
     }
   }
 }
