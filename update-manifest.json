@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.0",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.0/DirectFlux-update.zip",
-      "size": 14124230,
-      "sha256": "48c34c15b458afe19ada91d936f1076c3b0ff98435cfdb5f421630590033760e",
+      "version": "0.8.1",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.1/DirectFlux-update.zip",
+      "size": 14129393,
+      "sha256": "24c10b0d62cf341b848963ea34e65a52e405b85e26a5b0466c8e97fb1bb46cd3",
       "file": "DirectFlux.exe",
-      "notes": "ウェルカム画面からFluxerアカウントにログインし、Fluxerに改造データを入れるか選べるようにしました。入れるとボイスチャンネルの端にDF-VCボタンが出て、入室したまま音声と画面共有だけ直接接続に切り替えられます。背景画像はFluxer左下のDirectFluxボタンから設定・調整できます。ツール本体は設定画面だけになりました。改造データはいつでも設定から消して元に戻せます。"
+      "notes": "ウェルカム画面を画面全体に広げ、ツール本体はDiscord風の画面をやめてシンプルな設定画面だけにしました。設定からデータをリセットして、ログイン・設定・フレンド・DM・背景・改造データを全部消して最初に戻せるようにしました。改造データが入れられない問題を直しました。Fluxerを完全終了してもDirectFluxの窓を開いている間は終了しなくなり、入れる前にFluxerが起動中かどうかを確認して案内します。改造データの書き込みは、組み立てた中身を確かめてから置き換える形にしました。"
     }
   }
 }
