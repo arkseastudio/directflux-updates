@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.5.2",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.2/DirectFlux-update.zip",
-      "size": 14078213,
-      "sha256": "32d9fe05eae8155862f5311a6f1184bcbcd61e56a3bbd71504dd8e460573c662",
+      "version": "0.5.3",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.3/DirectFlux-update.zip",
+      "size": 14079125,
+      "sha256": "2abc3a60f17d3e02b926340f3a2f421550eef6c4dbae88331ec6d2ba3df391fd",
       "file": "DirectFlux.exe",
-      "notes": "マイクとプレビューの開始処理を直し、マイクの状態表示を追加しました。背景画像ではポップアップやメニューに薄い背景を付けて読みやすくしました。"
+      "notes": "選択したマイクをそのまま使うよう入力デバイス設定を直し、設定と使用中のマイクが一致するか表示するようにしました。"
     }
   }
 }
