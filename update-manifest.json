@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.8",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.8/DirectFlux-update.zip",
-      "size": 14145219,
-      "sha256": "26da9779e89676407b5b736d865e4e9ea4fd74e65007610f0bf96897fc572c2b",
+      "version": "0.8.9",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.9/DirectFlux-update.zip",
+      "size": 14146475,
+      "sha256": "237c5b409b261f12116b234728dad807d5fe7689a9d6a51975371eed01c5eeb3",
       "file": "DirectFlux.exe",
-      "notes": "DirectFluxのボタンを2つ、左端のダイレクトメッセージとお気に入りチャンネルのボタンの下に配置しました。コミュニティサーバーのボタンは下へずれます。1つ目はDirectFlux画面、2つ目は画面共有です。左下の音声パネルのボタンからも新しい画面が開くように直しました。"
+      "notes": "左端の画面共有ボタンを消しました。旧オーバーレイパネルも出ないようにしました。ダイレクトメッセージ画面の左側に、DirectFluxを使っている友達だけを一覧表示するようにしました。"
     }
   }
 }
