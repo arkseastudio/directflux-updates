@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.3",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.3/DirectFlux-update.zip",
-      "size": 14129731,
-      "sha256": "62e14cec5437a3cd33d65b982e10a6244312da9edd5e4b6020d555f08bd7215c",
+      "version": "0.8.4",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.4/DirectFlux-update.zip",
+      "size": 14133565,
+      "sha256": "354dd7962081c9b350e9736050bfb05e391247bf23c06ba372a4b738c1557aa4",
       "file": "DirectFlux.exe",
-      "notes": "フレンドがいる状態で起動すると設定画面へ行けなくなる問題を直しました。起動直後の初期化で止まっていたのが原因です。初期表示も設定画面にしました。アップデート確認ボタンの反応もはっきりさせ、起動後に自動で一度確認します。"
+      "notes": "ログインしたアカウントのアイコン画像が出るようにしました。設定画面の上に設定／背景画像のタブを付けました。DirectFlux-VC中はFluxer側のボタンと左下表示が緑色で「DF-VC中」になり、参加者と接続状態、音声の実測kbpsも見えるようにしました。DF-VC中はFluxer側の音声を止めて、DirectFluxの音声だけが聞こえるようにしました。画面共有はパネルから押すとFluxerにポップアップが出て、共有中と相手の共有はDirectFluxの設定画面上のビューアで見られます。改造データは設定から更新できるようにしました。"
     }
   }
 }
