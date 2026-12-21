@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.3.6",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.6/DirectFlux-update.zip",
-      "size": 14087916,
-      "sha256": "dbc690f9e23e999ee7b003795b2c6a7d19bc59ebdedb9e3a397a12ba2d46972d",
+      "version": "0.3.7",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.7/DirectFlux-update.zip",
+      "size": 14088171,
+      "sha256": "47c555c783082896fc0aa3c66d095bb8b8edb1396781c2dc4338113abd55b610",
       "file": "DirectFlux.exe",
-      "notes": "パネルと本体の中継が共有できていなかった問題を直し、中継の状態表示を追加しました。"
+      "notes": "背景画像の適用ボタンを追加し、本体を開く処理と自分の声のプレビューを直しました。"
     }
   }
 }
