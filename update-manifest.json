@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.5.5",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.5/DirectFlux-update.zip",
-      "size": 14080371,
-      "sha256": "ad2942acd92f25a926975dc65ca0a05a6c7a73bf34cb41aa225e9e5f9e7c615f",
+      "version": "0.5.6",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.6/DirectFlux-update.zip",
+      "size": 14080743,
+      "sha256": "def7ab6027cba756ca157bc1460c8958ccb74bf9b3c585c784c2d4d519b0bf69",
       "file": "DirectFlux.exe",
-      "notes": "マイクテストで声が聞こえなくなった問題と、背景画像の上でUIが読めない問題を直しました。"
+      "notes": "DeepFilterNetで声が返らない問題を直し、無音のときは自動でそのままの声に切り替えるようにしました。背景画像でUIが見えなくなる問題も直しました。"
     }
   }
 }
