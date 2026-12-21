@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.3.3",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.3/DirectFlux-update.zip",
-      "size": 14084560,
-      "sha256": "4f5eefd8b4e0924661c1b7963d8b197bac610807e26b2b5868fa828e5b8219da",
+      "version": "0.3.4",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.4/DirectFlux-update.zip",
+      "size": 14085468,
+      "sha256": "dbbb463f1baf025c4d2c5128ff492ffed749faff1c1618c61f2bd44b9b857ae4",
       "file": "DirectFlux.exe",
-      "notes": "音声を256kbps、画面共有を30fpsにし、ハードウェアエンコード優先の設定を追加しました。フレンドコードで追加できるようにし、IDを推測できない長い文字列にしました。"
+      "notes": "Fluxer画面のパネルと本体の通信方式を変え、ボタンやフレンド一覧が表示されるようにしました。"
     }
   }
 }
