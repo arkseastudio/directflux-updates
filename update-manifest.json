@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.1",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.1/DirectFlux-update.zip",
-      "size": 14129393,
-      "sha256": "24c10b0d62cf341b848963ea34e65a52e405b85e26a5b0466c8e97fb1bb46cd3",
+      "version": "0.8.2",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.2/DirectFlux-update.zip",
+      "size": 14129909,
+      "sha256": "c0b7a173600d7006aaf05613946f32534b4ab0ec38d307c1cda9312525a82236",
       "file": "DirectFlux.exe",
-      "notes": "ウェルカム画面を画面全体に広げ、ツール本体はDiscord風の画面をやめてシンプルな設定画面だけにしました。設定からデータをリセットして、ログイン・設定・フレンド・DM・背景・改造データを全部消して最初に戻せるようにしました。改造データが入れられない問題を直しました。Fluxerを完全終了してもDirectFluxの窓を開いている間は終了しなくなり、入れる前にFluxerが起動中かどうかを確認して案内します。改造データの書き込みは、組み立てた中身を確かめてから置き換える形にしました。"
+      "notes": "アップデート確認ボタンを押したときの反応をはっきりさせました。確認中はボタン表示が変わり、結果も画面とお知らせで出ます。起動後にも一度だけ自動で確認します。初期化で問題が起きても、ボタン類が反応しなくならないようにしました。"
     }
   }
 }
