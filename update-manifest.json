@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.5.4",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.4/DirectFlux-update.zip",
-      "size": 14079708,
-      "sha256": "5be57dbb3a36f5961f731f27191088a444ea44f84e81a6d084413da6874bb280",
+      "version": "0.5.5",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.5/DirectFlux-update.zip",
+      "size": 14080371,
+      "sha256": "ad2942acd92f25a926975dc65ca0a05a6c7a73bf34cb41aa225e9e5f9e7c615f",
       "file": "DirectFlux.exe",
-      "notes": "背景画像の上でUIが読めるよう直し、マイクテストでノイズ抑制後の声が聞こえるようにしました。入力感度の設定も追加しました。"
+      "notes": "マイクテストで声が聞こえなくなった問題と、背景画像の上でUIが読めない問題を直しました。"
     }
   }
 }
