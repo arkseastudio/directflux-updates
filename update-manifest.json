@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.3.5",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.5/DirectFlux-update.zip",
-      "size": 14085312,
-      "sha256": "45a8ff38d6eeca6dbc8c0702419fde78f4c985b364dd7c22bd3d7e8dfc004e97",
+      "version": "0.3.6",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.3.6/DirectFlux-update.zip",
+      "size": 14087916,
+      "sha256": "dbc690f9e23e999ee7b003795b2c6a7d19bc59ebdedb9e3a397a12ba2d46972d",
       "file": "DirectFlux.exe",
-      "notes": "パネルと本体の中継が動いていなかった問題を直しました。"
+      "notes": "パネルと本体の中継が共有できていなかった問題を直し、中継の状態表示を追加しました。"
     }
   }
 }
