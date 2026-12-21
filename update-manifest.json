@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.5.6",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.6/DirectFlux-update.zip",
-      "size": 14080743,
-      "sha256": "def7ab6027cba756ca157bc1460c8958ccb74bf9b3c585c784c2d4d519b0bf69",
+      "version": "0.5.7",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.7/DirectFlux-update.zip",
+      "size": 14078308,
+      "sha256": "795d7a107324a765518df626e1ec29bdf9a399a7d445ac8af616df721ae9e8fe",
       "file": "DirectFlux.exe",
-      "notes": "DeepFilterNetで声が返らない問題を直し、無音のときは自動でそのままの声に切り替えるようにしました。背景画像でUIが見えなくなる問題も直しました。"
+      "notes": "DeepFilterNetの初期化と処理を専用Workerへ移し、通常版・ll版でノイズ抑制された声が返るよう直しました。プロフィールポップアップにも薄い背景を付けました。"
     }
   }
 }
