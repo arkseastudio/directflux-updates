@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.7",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.7/DirectFlux-update.zip",
-      "size": 14144686,
-      "sha256": "70f0e1e0862c49e81dacc5642e98bfbc3e91f8d9d96dc47ccfa1ae11e4d470f7",
+      "version": "0.8.8",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.8/DirectFlux-update.zip",
+      "size": 14145219,
+      "sha256": "26da9779e89676407b5b736d865e4e9ea4fd74e65007610f0bf96897fc572c2b",
       "file": "DirectFlux.exe",
-      "notes": "改造データを更新するとき、Fluxerを自動で終了して、改造データを入れて、Fluxerを再起動するようにしました。手で完全終了する必要はありません。DF-VCへ切り替えられない場合があった入室判定も直しました。DirectFlux画面は閉じるボタンではなく、左端のほかのボタンを押すと切り替わります。左下の音声パネルにもDirectFluxボタンを置きました。"
+      "notes": "DirectFluxのボタンを2つ、左端のダイレクトメッセージとお気に入りチャンネルのボタンの下に配置しました。コミュニティサーバーのボタンは下へずれます。1つ目はDirectFlux画面、2つ目は画面共有です。左下の音声パネルのボタンからも新しい画面が開くように直しました。"
     }
   }
 }
