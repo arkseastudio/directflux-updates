@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.7.0",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.7.0/DirectFlux-update.zip",
-      "size": 14096661,
-      "sha256": "290f1bbc0c3025a11cc543ad0de262192d34be1a8846ddfbb95ce7d1fb42ee2b",
+      "version": "0.8.0",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.0/DirectFlux-update.zip",
+      "size": 14124230,
+      "sha256": "48c34c15b458afe19ada91d936f1076c3b0ff98435cfdb5f421630590033760e",
       "file": "DirectFlux.exe",
-      "notes": "Fluxerアカウントでログインできるようにしました。ログインするとFluxerのフレンドがそのまま表示され、コード交換なしで通話やDMができます。背景画像のCSSも作り直しました。"
+      "notes": "ウェルカム画面からFluxerアカウントにログインし、Fluxerに改造データを入れるか選べるようにしました。入れるとボイスチャンネルの端にDF-VCボタンが出て、入室したまま音声と画面共有だけ直接接続に切り替えられます。背景画像はFluxer左下のDirectFluxボタンから設定・調整できます。ツール本体は設定画面だけになりました。改造データはいつでも設定から消して元に戻せます。"
     }
   }
 }
