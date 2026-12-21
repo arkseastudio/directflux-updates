@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.4",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.4/DirectFlux-update.zip",
-      "size": 14133565,
-      "sha256": "354dd7962081c9b350e9736050bfb05e391247bf23c06ba372a4b738c1557aa4",
+      "version": "0.8.6",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.6/DirectFlux-update.zip",
+      "size": 14140293,
+      "sha256": "11edcc09f29c5bec0379e508e5ece6da234a35a71e186808fbd557a087a3fabd",
       "file": "DirectFlux.exe",
-      "notes": "ログインしたアカウントのアイコン画像が出るようにしました。設定画面の上に設定／背景画像のタブを付けました。DirectFlux-VC中はFluxer側のボタンと左下表示が緑色で「DF-VC中」になり、参加者と接続状態、音声の実測kbpsも見えるようにしました。DF-VC中はFluxer側の音声を止めて、DirectFluxの音声だけが聞こえるようにしました。画面共有はパネルから押すとFluxerにポップアップが出て、共有中と相手の共有はDirectFluxの設定画面上のビューアで見られます。改造データは設定から更新できるようにしました。"
+      "notes": "画面共有が相手に見えない問題を直しました。Fluxer側は左下のパネルをやめて、左端のDMボタンの下にDirectFluxボタンを追加し、押すと新しい画面として開くようにしました。背景画像の設定はFluxerの設定「テーマ」の先頭にも出るようにしました。DF-VCはボイスチャンネルへ入っているときだけ有効化できます。画面共有中はボイスチャンネルに紫色のバッジが出て、見る人はそこを押して見られます。DF-VCの状態は切り替え済み・接続済み・実測kbpsまで表示します。画面共有は専用ポップアップから開始し、許可確認のリンク表示を出さないようにしました。"
     }
   }
 }
