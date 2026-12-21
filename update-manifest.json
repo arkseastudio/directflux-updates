@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.5.1",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.1/DirectFlux-update.zip",
-      "size": 14077195,
-      "sha256": "a358099557d5a3df0ee0a3941b7b6d12ae3acd017dc6946cb2703bdfe9a37e23",
+      "version": "0.5.2",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.2/DirectFlux-update.zip",
+      "size": 14078213,
+      "sha256": "32d9fe05eae8155862f5311a6f1184bcbcd61e56a3bbd71504dd8e460573c662",
       "file": "DirectFlux.exe",
-      "notes": "マイク・スピーカーの入出力デバイス設定と入力レベルを追加し、プレビューと背景画像の適用を直しました。ミュート表示に斜め線を入れ、フレンドとグループ通話をタブに整理しました。"
+      "notes": "マイクとプレビューの開始処理を直し、マイクの状態表示を追加しました。背景画像ではポップアップやメニューに薄い背景を付けて読みやすくしました。"
     }
   }
 }
