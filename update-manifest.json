@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.5.0",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.0/DirectFlux-update.zip",
-      "size": 14075088,
-      "sha256": "93d68112695a35980a02c127f65f72e656c3f6db4df08ffd2567dcafac1b0be6",
+      "version": "0.5.1",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.5.1/DirectFlux-update.zip",
+      "size": 14077195,
+      "sha256": "a358099557d5a3df0ee0a3941b7b6d12ae3acd017dc6946cb2703bdfe9a37e23",
       "file": "DirectFlux.exe",
-      "notes": "グループ通話を追加し、プロフィール設定と自分の声のプレビューを直しました。背景画像のCSS出力は本体の背景画面から行います。"
+      "notes": "マイク・スピーカーの入出力デバイス設定と入力レベルを追加し、プレビューと背景画像の適用を直しました。ミュート表示に斜め線を入れ、フレンドとグループ通話をタブに整理しました。"
     }
   }
 }
