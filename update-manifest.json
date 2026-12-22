@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.14",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.14/DirectFlux-update.zip",
-      "size": 14150409,
-      "sha256": "78f0293c25370918b406a7bf0b323822d182f792ba109197bb2023c421fbfe7b",
+      "version": "0.8.15",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.15/DirectFlux-update.zip",
+      "size": 14150643,
+      "sha256": "342acc3f91a81114992f8c6feeb0328892745ebdef8520d66a6eb1293cd7f982",
       "file": "DirectFlux.exe",
-      "notes": "DirectFluxの友達欄を、ダイレクトメッセージ画面の左の友達一覧の下に表示するように直しました。テーマ設定の背景画像欄が出ない場合の差し込み先も広げました。"
+      "notes": "DirectFluxの友達欄が横に並んでしまう問題を直し、左の友達一覧の下に縦に表示するようにしました。"
     }
   }
 }
