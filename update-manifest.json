@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.11",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.11/DirectFlux-update.zip",
-      "size": 14150222,
-      "sha256": "cef4ec7ab823fece236ce41881fd64c91c64307d0b612f1737a6f9bee0b33cdf",
+      "version": "0.8.12",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.12/DirectFlux-update.zip",
+      "size": 14149992,
+      "sha256": "0e99e62ecca07f4f6a74ea054c133fb808f7fa4a9fdaed34b2a50af867171c6e",
       "file": "DirectFlux.exe",
-      "notes": "DirectFluxの友達欄はダイレクトメッセージ画面の左側だけに表示するように戻しました。画面共有は専用ポップアップで画面とウィンドウの一覧から選ぶ形にしました。ツールアプリのスライダーをアクセント色の塗りとつまみに直しました。"
+      "notes": "起動するたびに、アプリアイコンのバーが左から順に立ち上がるモーションを表示するようにしました。"
     }
   }
 }
