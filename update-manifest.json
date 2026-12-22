@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.12",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.12/DirectFlux-update.zip",
-      "size": 14149992,
-      "sha256": "0e99e62ecca07f4f6a74ea054c133fb808f7fa4a9fdaed34b2a50af867171c6e",
+      "version": "0.8.13",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.13/DirectFlux-update.zip",
+      "size": 14150241,
+      "sha256": "d8f6fd39eb5238d79b8edb56151503ea223e72191d5b61d18db09e3caa8a40da",
       "file": "DirectFlux.exe",
-      "notes": "起動するたびに、アプリアイコンのバーが左から順に立ち上がるモーションを表示するようにしました。"
+      "notes": "更新時に旧版の退避先が使用中で消せない場合でも、名前を変えて更新を続けられるようにしました。"
     }
   }
 }
