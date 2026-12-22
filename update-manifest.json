@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.13",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.13/DirectFlux-update.zip",
-      "size": 14150241,
-      "sha256": "d8f6fd39eb5238d79b8edb56151503ea223e72191d5b61d18db09e3caa8a40da",
+      "version": "0.8.14",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.14/DirectFlux-update.zip",
+      "size": 14150409,
+      "sha256": "78f0293c25370918b406a7bf0b323822d182f792ba109197bb2023c421fbfe7b",
       "file": "DirectFlux.exe",
-      "notes": "更新時に旧版の退避先が使用中で消せない場合でも、名前を変えて更新を続けられるようにしました。"
+      "notes": "DirectFluxの友達欄を、ダイレクトメッセージ画面の左の友達一覧の下に表示するように直しました。テーマ設定の背景画像欄が出ない場合の差し込み先も広げました。"
     }
   }
 }
