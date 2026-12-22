@@ -3,12 +3,12 @@
   "channel": "stable",
   "releases": {
     "app": {
-      "version": "0.8.10",
-      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.10/DirectFlux-update.zip",
-      "size": 14147234,
-      "sha256": "91971ddbef143006478cfd931a880a2232f7f49ec7dd163160258b06539270f9",
+      "version": "0.8.11",
+      "url": "https://github.com/arkseastudio/directflux-updates/releases/download/v0.8.11/DirectFlux-update.zip",
+      "size": 14150222,
+      "sha256": "cef4ec7ab823fece236ce41881fd64c91c64307d0b612f1737a6f9bee0b33cdf",
       "file": "DirectFlux.exe",
-      "notes": "ダイレクトメッセージ画面のDirectFluxの友達欄が消える問題を直しました。DirectFlux画面にも友達一覧を出しました。DF-VCに入っていないときは退出ボタンを隠し、画面共有も開始できないようにしました。マイクボタンは今の入出力設定をポップアップで表示します。"
+      "notes": "DirectFluxの友達欄はダイレクトメッセージ画面の左側だけに表示するように戻しました。画面共有は専用ポップアップで画面とウィンドウの一覧から選ぶ形にしました。ツールアプリのスライダーをアクセント色の塗りとつまみに直しました。"
     }
   }
 }
